@@ -1,3 +1,12 @@
+Pro User stories je dobrý si vytvořit template a tam se dá dát i label a ten pak lidi zvolí a dát jim tam jen místa co maj doplnit aby drželi strukturu
+V angličtině se názvy jako Business vocabulary píšou s velkýma písmenama Business Vocabulary
+Pak můžeme kliknout na tlačítko odkaz kde pak se můžeme rovnou odkazovat na tento termín, dá nám to systematičnost
+
+Chybí user story na vytvoření materiálu, přidat klidně víc user stories než co máme
+na kontrolu se bude pak hodit usecase
+Na uspořádání použít labely nebo to dát na wikinu
+Na příště vytvořit usecasy jak uživatel interaguje se systémem
+
 ### Studijní materiál
 
 TODO: definice
