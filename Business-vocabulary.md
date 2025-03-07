@@ -6,6 +6,7 @@ Chybí user story na vytvoření materiálu, přidat klidně víc user stories n
 na kontrolu se bude pak hodit usecase
 Na uspořádání použít labely nebo to dát na wikinu
 Na příště vytvořit usecasy jak uživatel interaguje se systémem
+AI při používání pomocí API má možnost dát výstup v jsonu přímo s nějakým formátem tak to používat
 
 ### Studijní materiál
 
