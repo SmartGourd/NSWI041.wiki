@@ -10,8 +10,8 @@ AI při používání pomocí API má možnost dát výstup v jsonu přímo s n�
 
 ### Studijní materiál
 
-TODO: definice
+Dokument, který lze použít k výuce nebo opakování učiva.
 
 ### Formát studijního materiálu
 
-TODO:
+Upřesnění účelu studijního materiálu, tedy k čemu se bude využívat. Např. kartičky, kvíz, stručný přehled.
