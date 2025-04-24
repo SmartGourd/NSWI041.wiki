@@ -2,7 +2,7 @@
 - Dokument, který lze použít k výuce nebo opakování učiva.
 
 ### Formát studijního materiálu
-- Upřesnění účelu studijního materiálu, tedy k čemu se bude využívat. Např. kartičky, kvíz, stručný přehled, pracovní list...
+- Upřesnění podoby studijního materiálu za zadaného standardu formátu a k čemu se bude využívat. Např. kartičky, kvíz, stručný přehled, pracovní list...
 
 ### Značka materiálu
 - Každý materiál může být označen značkami popisující téma nebo formát materiálu
