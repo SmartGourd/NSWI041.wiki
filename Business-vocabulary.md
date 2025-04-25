@@ -45,5 +45,8 @@
 ### Generátor materiálů
 - Využívá AI k vytvoření studijních materiálů na základě zadaného tématu.
 
+### Zpětná vazba
+- Studenti mohou k materiálům dávat zpětnou vazbu neboli upozorňovat na nedostatky či chyby v materiálu
+
 
 
